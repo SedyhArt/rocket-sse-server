@@ -1,0 +1,8 @@
+.env
+gcp/.confs
+**/node_modules/
+**/dist/
+.idea
+.DS_Store
+next-env.d.ts
+.next
